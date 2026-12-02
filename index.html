@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kababjees Fried Chicken | Practice Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <center>
+        <div class="top"> </div>
+        <!-- NAVBAR -->
+        <header class="navbar">
+            <div class="nav-left">
+                <div class="location-control">
+                    <input type="checkbox" id="location-toggle">
+                    <label class="location-button" for="location-toggle">📍 Change Location</label>
+
+                    <div class="location-popup">
+                        <label class="popup-close" for="location-toggle">×</label>
+                        <h2>Select Your Location</h2>
+                        <p class="popup-subtitle">Choose your city and area to continue.</p>
+
+                        <h3>Select City</h3>
+                        <div class="city">
+                            <label class="city-card">
+                                <input type="radio" name="city" checked>
+                                <img src="https://images.unsplash.com/photo-1570168007204-dfb528c6958f?auto=format&fit=crop&w=500&q=80"
+                                    alt="Karachi city">
+                                <span>Karachi</span>
+                            </label>
+                            <label class="city-card">
+                                <input type="radio" name="city">
+                                <img src="https://images.unsplash.com/photo-1595658658481-d53d3f999875?auto=format&fit=crop&w=500&q=80"
+                                    alt="Lahore city">
+                                <span>Lahore</span>
+                            </label>
+                            <label class="city-card">
+                                <input type="radio" name="city">
+                                <img src="https://images.unsplash.com/photo-1595658658481-d53d3f999875?auto=format&fit=crop&w=500&q=80"
+                                    alt="Islamabad city">
+                                <span>Islamabad</span>
+                            </label>
+                            <label class="city-card">
+                                <input type="radio" name="city">
+                                <img src="https://images.unsplash.com/photo-1609948543911-7f01ff385be5?auto=format&fit=crop&w=500&q=80"
+                                    alt="Hyderabad city">
+                                <span>Hyderabad</span>
+                            </label>
+                        </div>
+
+                        <h3>Choose Area</h3>
+                        <select class="area-select">
+                            <option>Select your area</option>
+                            <option>2 Talwar</option>
+                            <option>Clifton</option>
+                            <option>Gulshan-e-Iqbal</option>
+                            <option>North Nazimabad</option>
+                            <option>DHA</option>
+                            <option>PECHS</option>
+                        </select>
+                        <label class="select-location" for="location-toggle">Select Location</label>
+                        <p class="small-note">Demo interaction: city and area can be selected in this popup.</p>
+                    </div>
+                </div>
+
+                <div class="contact-info">
+                    <strong>Contact Us</strong>
+                    <span>021-111-666-111</span>
+                </div>
+            </div>
+
+            <a class="logo" href="#home">
+                <img src="images/chicken.png" alt="Chicken">
+            </a>
+
+            <div class="nav-right">
+                <a class="complaint-link" href="#contact">
+                    <strong>Submit Your Complaint</strong>
+                    <span>From Complaint to Care - Share With Us.</span>
+                </a>
+                <a class="nav-icon" href="#menu-items" aria-label="Shopping cart">🛒</a>
+                <div class="menu-control">
+                    <input type="checkbox" id="menu-toggle">
+                    <label class="menu-button" for="menu-toggle">☰</label>
+                    <div class="menu-popup">
+                        <label class="menu-close" for="menu-toggle">×</label>
+                        <br><br>
+                        <h2>Menu</h2>
+                        <a href="#home">Home</a>
+                        <a href="#menu-items">Our Menu</a>
+                        <a href="#deals">Deals</a>
+                        <a href="#about">About Us</a>
+                        <a href="#contact">Contact Us</a>
+                    </div>
+                </div>
+            </div>
+    </center>
+    </header>
+    <section>
+        <center>
+            <div class="banner">
+                <img src="https://kababjeesfriedchicken.com/api/images/kababjeesfriedchicken?url=https%3A%2F%2Fassets.indolj.io%2Fupload%2F1793463470_de99d57c892bc488.jpg%3Fver%3D10&w=1920&q=85"
+                    alt=""width=100%>
+            </div>
+        </center>
+    </section>
+    <section>
+        <div class="section-heading">
+            <h1>🔥 POPULAR ITEMS</h1>
+            <p>Most Ordered Right Now</p>
+        </div>
+
+        <div class="products-container">
+            <div class="product-card">
+                <img src="https://kababjeesfriedchicken.com/api/images/kababjeesfriedchicken?url=https%3A%2F%2Fassets.indolj.io%2Fupload%2F1791694074-Ultimate-Crunch-feast-.jpg%3Fq%3D10&w=640&q=75"
+                    alt="Food">
+
+                <h2>ULTIMATE CRUNCH FEAST</h2>
+
+                <div class="price-row">
+                    <p>RS. 1500</p>
+                    <button>+</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://kababjeesfriedchicken.com/api/images/kababjeesfriedchicken?url=https%3A%2F%2Fassets.indolj.io%2Fupload%2F1775916410-chickncrunchburger.jpg%3Fq%3D10&w=640&q=75"
+                    alt="Food">
+
+                <h2>Chick N' Crunch Burger</h2>
+
+                <div class="price-row">
+                    <p>RS.310</p>
+                    <button>+</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://kababjeesfriedchicken.com/api/images/kababjeesfriedchicken?url=https%3A%2F%2Fassets.indolj.io%2Fupload%2F1791692813-ChicknCrunchBurgerWithDrinkandFries1.jpg%3Fq%3D10&w=640&q=75"
+                    alt="Burger">
+
+                <h2>Chick N Crunch Burger,Fries & Regular Drink</h2>
+
+                <div class="price-row">
+                    <p>RS. 590</p>
+                    <button>+</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://kababjeesfriedchicken.com/api/images/kababjeesfriedchicken?url=https%3A%2F%2Fassets.indolj.io%2Fupload%2F1775904280-WhatsAppImage2026-04-11at3.44.30PM.jpeg%3Fq%3D10&w=640&q=75"
+                    alt="Burger">
+
+                <h2>THE MAJESTY</h2>
+
+                <div class="price-row">
+                    <p>RS. 770</p>
+                    <button>+</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section>
+        <center>
+            <div class="arabic">
+                <img src="https://kababjeesfriedchicken.com/api/images/kababjeesfriedchicken?url=https%3A%2F%2Fassets.indolj.io%2Fupload%2F1788868876-Group-520--1-.webp%3Fq%3D10&w=1080&q=75"
+                    alt="">
+            </div>
+        </center>
+    </section>
+    <section class="container">
+        <div class="card">
+            <img src="https://kababjeesfriedchicken.com/api/images/kababjeesfriedchicken?url=https%3A%2F%2Fassets.indolj.io%2Fupload%2F1794288012-fried-chicken-mandii1.jpeg%3Fq%3D10&w=640&q=75"
+                alt="Fried Fish Mandi">
+            <h2>FRIED FISH MANDI</h2>
+            <p>Golden, crispy fried fish served over a bed of aromatic Arabic-style Mandi rice...</p>
+            <h2>RS. 1500 <button>+</button></h2>
+        </div>
+        <div class="card">
+            <img src="https://kababjeesfriedchicken.com/api/images/kababjeesfriedchicken?url=https%3A%2F%2Fassets.indolj.io%2Fupload%2F1794288075-fried-chicken-madbee.jpeg%3Fq%3D10&w=640&q=75"
+                alt="Fried Fish Madabee">
+            <h2>FRIED FISH MADABEE</h2>
+            <p>Crispy, golden-fried fish paired with flavorful Arabic-style Madabee rice...</p>
+            <h2>RS. 1550 <button>+</button></h2>
+        </div>
+        <div class="card">
+            <img src="https://kababjeesfriedchicken.com/api/images/kababjeesfriedchicken?url=https%3A%2F%2Fassets.indolj.io%2Fupload%2F1788862643-INDOLJ3.jpg%3Fq%3D10&w=640&q=75"
+                alt="Classic Fried Chicken">
+            <h2>CLASSIC FRIED PLAIN</h2>
+            <p>Delicious fried chicken served with special Arabic rice.</p>
+            <h2>RS. 1150 <button>+</button></h2>
+        </div>
+        <div class="card">
+            <img src="https://kababjeesfriedchicken.com/api/images/kababjeesfriedchicken?url=https%3A%2F%2Fassets.indolj.io%2Fupload%2F1788862698-SpicyFcopy.jpg%3Fq%3D10&w=640&q=75"
+                alt="Spicy Fried Chicken">
+            <h2>SPICY FRIED CHICKEN</h2>
+            <p>Spicy fried chicken served with tasty mandi rice.</p>
+            <h2>RS. 1150 <button>+</button></h2>
+        </div>
+    </section>
+    <section class="Summer-Deals">
+        <center> <img
+                src="https://kababjeesfriedchicken.com/api/images/kababjeesfriedchicken?url=https%3A%2F%2Fassets.indolj.io%2Fupload%2F1782134355-Summer-Deals.webp%3Fq%3D10&w=1080&q=75"
+                alt="" width="1000"> </center>
+
+        </div>
+        <div class="container">
+            <div class="card">
+                <img
+                    src="https://kababjeesfriedchicken.com/api/images/kababjeesfriedchicken?url=https%3A%2F%2Fassets.indolj.io%2Fupload%2F1791693977-Summer-Deal.jpg%3Fq%3D10&w=640&q=75">
+                <h2>SUMMER DEAL 1</h2>
+                <p>Chick N Crunch, Crispy Chicken Pc & Regular Drink [Can/345ml Drink] (Selecting Chicken part is not
+                    Applicable on promotion Set)</p>
+                <h3>RS.620</h3>
+                <button>+</button>
+            </div>
+        </div>
+    </section>
+    <section class="Premium-Burgers">
+        <div>
+            <center> <img
+                    src="https://kababjeesfriedchicken.com/api/images/kababjeesfriedchicken?url=https%3A%2F%2Fassets.indolj.io%2Fupload%2F1782138256-Premium-Burgers.webp%3Fq%3D10&w=1080&q=75"
+                    alt="" width="1000">
+
+        </div>
+        </center>
+        <div class="container">
+            <div class="card">
+                <img
+                    src="https://kababjeesfriedchicken.com/api/images/kababjeesfriedchicken?url=https%3A%2F%2Fassets.indolj.io%2Fupload%2F1766490191-dd%20-%20Copy.jpg%3Fq%3D10&w=640&q=75">
+                <h2>Beef Smash Burger</h2>
+                <p>A pillowy soft potato bun embracing a juicy beef patty, draped in melted cheese and topped with
+                    sweet, slow-caramelized onions. Pure comfort in every bite.</p>
+                <h3>RS.920</h3>
+                <button>+</button>
+            </div>
+            <div class="card">
+                <img
+                    src="https://kababjeesfriedchicken.com/api/images/kababjeesfriedchicken?url=https%3A%2F%2Fassets.indolj.io%2Fupload%2F1761553833-sindh%202.jpg%3Fq%3D10&w=640&q=75">
+                <h2>Beef Smash Lacha Paratha</h2>
+                <p>We bring you our Original Smash Lacha Paratha Burger.Crispy lacha paratha stuffed with a juicy beef
+                    patty, melting cheese, and sweet caramelized onions.</p>
+                <h3>RS.890</h3>
+                <button>+</button>
+            </div>
+    </section>
+    <section class="Chicky-Bites">
+        <div>
+            <center> <img
+                    src="https://kababjeesfriedchicken.com/api/images/kababjeesfriedchicken?url=https%3A%2F%2Fassets.indolj.io%2Fupload%2F1782134374-chicky-bites.webp%3Fq%3D10&w=1080&q=75"
+                    alt="" width="1000">
+
+        </div>
+        </center>
+        <div class="container">
+            <div class="card">
+                <img
+                    src="https://kababjeesfriedchicken.com/api/images/kababjeesfriedchicken?url=https%3A%2F%2Fassets.indolj.io%2Fupload%2F1775899070-Sizzling-Salsa-Chicky-Bites.webp%3Fq%3D10&w=640&q=75">
+                <h2>Sizzling Salsa Chicken Bites</h2>
+                <p>9 Pcs. Crisp to perfection chicken bites, dusted with our special sizzling salsa seasoning.</p>
+                <h3>RS.490</h3>
+                <button>+</button>
+            </div>
+            <div class="card">
+                <img
+                    src="https://kababjeesfriedchicken.com/api/images/kababjeesfriedchicken?url=https%3A%2F%2Fassets.indolj.io%2Fupload%2F1775899086-Plain-Chicky-Bites.webp%3Fq%3D10&w=640&q=75">
+                <h2>PLAIN CHICKEN BITES 9 PCS</h2>
+                <p>9 Pcs. Crisp to perfection, our crispy yet juicy bucket of chicken bites. Perfect choice for kids.
+                </p>
+                <h3>RS.490</h3>
+                <button>+</button>
+            </div>
+            <div class="card">
+                <img
+                    src="https://kababjeesfriedchicken.com/api/images/kababjeesfriedchicken?url=https%3A%2F%2Fassets.indolj.io%2Fupload%2F1775899042-Buffalo-Chicky-Bites.webp%3Fq%3D10&w=640&q=75">
+                <h2>BUFFALO CHICKEN BITES 9 PCS</h2>
+                <p>9 Pcs. Crisp to perfection chicken bites, topped with tangy spicy buffalo sauce.</p>
+                <h3>RS.490</h3>
+                <button>+</button>
+            </div>
+            <div class="card">
+                <img
+                    src="https://kababjeesfriedchicken.com/api/images/kababjeesfriedchicken?url=https%3A%2F%2Fassets.indolj.io%2Fupload%2F1775907169-Thai-Sweet-chilli-Chicky-Bites.webp%3Fq%3D10&w=640&q=75">
+                <h2>THAI SWEET CHILLI CHICKEN BITES 9 PCS</h2>
+                <p>9 Pcs. Crisp to perfection chicken bites, tossed in sweet yet spicy chilli sauce for a succulent
+                    experience.</p>
+                <h3>RS.490</h3>
+                <button>+</button>
+            </div>
+            <div class="card">
+                <img
+                    src="https://kababjeesfriedchicken.com/api/images/kababjeesfriedchicken?url=https%3A%2F%2Fassets.indolj.io%2Fupload%2F1775899011-Honey-Mustard-Chicky-Bites.webp%3Fq%3D10&w=640&q=75">
+                <h2>HONEY MUSTARD CHICKEN BITES 9 PCS</h2>
+                <p>9 Pcs. Crisp to perfection chicken bites, tossed in sweet yet delicious honey mustard sauce.</p>
+                <h3>RS.490</h3>
+                <button>+</button>
+            </div>
+    </section>
+
+    <section class="Baverages">
+        <div>
+            <center> <img
+                    src="https://kababjeesfriedchicken.com/api/images/kababjeesfriedchicken?url=https%3A%2F%2Fassets.indolj.io%2Fupload%2F1782134325-BEVERAGES.webp%3Fq%3D10&w=1080&q=75"
+                    alt="" width="1000">
+
+        </div>
+        </center>
+        <div class="container">
+            <div class="card">
+                <img
+                    src="https://kababjeesfriedchicken.com/api/images/kababjeesfriedchicken?url=https%3A%2F%2Fassets.indolj.io%2Fupload%2F1775907708-Regular-Water.webp%3Fq%3D10&w=640&q=75">
+                <h2>Premium Drinking Water 500 ml</h2>
+                <h3>RS.120</h3>
+                <button>+</button>
+            </div>
+            <div class="card">
+                <img
+                    src="https://kababjeesfriedchicken.com/api/images/kababjeesfriedchicken?url=https%3A%2F%2Fassets.indolj.io%2Fupload%2F1791693717-Regular-Drink.jpg%3Fq%3D10&w=640&q=75">
+                <h2>REGULAR DRINK</h2>
+                <h3>RS.150</h3>
+                <button>+</button>
+            </div>
+    </section>
+    <div>
+    <center><img src="images/last-pic.png" alt="" width="100%"></center>
+</div>
+<section class="footer-info">
+
+    <div class="footer-about">
+        <h2>Kababjees Fried Chicken – Redefining the fast-food experience with exceptional fried chicken</h2>
+        <p>This haven for fried chicken enthusiasts serves up an array of tantalizing options, featuring a menu that boasts the crispiest and most flavorful chicken in the city. At Kababjees Fried Chicken, each dish is a masterpiece, from the classic Crispy Chicken to the ever-popular Crispy Zenga Burger.
+        Our Kababjees Fried Chicken menu is carefully curated to ensure every bite is a delightful experience. Whether you're craving Crispy Chicken Wings or the best fried chicken in Karachi, our menu is designed to cater to all tastes. What sets us apart is our dedication to quality and flavor, making us a standout choice for fried chicken in Karachi.
+        </p>
+    </div>
+
+    <div class="footer-content">
+
+        <div class="footer-logo">
+            <img src="images/chicken.png" alt="Kababjees Logo">
+        </div>
+
+        <div class="footer-column">
+            <h3>Contact us</h3>
+            <p>📞 021-111-666-111</p>
+            <p>📍 Khaliq-uz-Zaman Rd, Block 8<br>
+            Clifton, Karachi, Karachi City,<br>
+            Sindh 75600</p>
+        </div>
+
+        <div class="footer-column">
+            <h3>Follow us</h3>
+            <p>🔴 Facebook &nbsp; Instagram</p>
+        </div>
+
+        <div class="footer-column">
+            <h3>Help</h3>
+            <a href="#">Submit Your Complaint</a>
+            <a href="#">Our Locations</a>
+            <a href="#">Blogs</a>
+            <a href="#">Bank Discounts</a>
+        </div>
+
+    </div>
+    
+    <div class="footer-food">
+         <img src="https://kababjeesfriedchicken.com/assets/images/KababjeesFried/footerbg.webp" alt="Kababjees Food"  width="70%">
+    
+    </div>
+
+    <div class="footer-bottom">
+        indolj &nbsp; FROM &nbsp; keenon &nbsp; | &nbsp;
+        PRIVACY POLICY &nbsp; | &nbsp; FAQS
+    </div>
+</section>
+</html>
